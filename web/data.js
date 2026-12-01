@@ -1,5 +1,5 @@
 // scripts/build_map_data.py で生成。手で編集しない
-window.DATA_INFO = {"asOf": "11月1日", "entry": "12月"};
+window.DATA_INFO = {"asOf": "12月1日", "entry": "1月"};
 window.FACILITIES = [
  {
   "name": "報恩保育園",
@@ -46,12 +46,12 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
-   1,
+   0,
+   2,
    8,
    0,
    2,
-   4
+   6
   ],
   "waiting": [
    0,
@@ -82,10 +82,10 @@ window.FACILITIES = [
    2,
    3,
    0,
-   1
+   0
   ],
   "waiting": [
-   1,
+   0,
    0,
    0,
    0,
@@ -142,7 +142,7 @@ window.FACILITIES = [
    0,
    1,
    1,
-   3,
+   2,
    0,
    0
   ],
@@ -178,7 +178,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   10,
+   15,
    0,
    0,
    2,
@@ -209,8 +209,8 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   6,
-   1,
+   5,
+   0,
    0,
    null,
    null,
@@ -235,12 +235,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0,
+   1,
    2,
    0
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    0,
@@ -271,7 +271,7 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    0,
@@ -295,14 +295,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
+   0,
    1,
-   2,
    1,
    0,
    0
   ],
   "waiting": [
-   3,
+   4,
    0,
    0,
    0,
@@ -333,9 +333,9 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   10,
+   13,
    3,
-   0,
+   1,
    0,
    0,
    0
@@ -357,14 +357,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    1,
    1,
    0
   ],
   "waiting": [
-   0,
+   2,
    1,
    0,
    0,
@@ -387,19 +387,19 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
-   0,
    1,
+   0,
+   0,
    0,
    0,
    0
   ],
   "waiting": [
    1,
+   0,
+   0,
+   0,
    1,
-   0,
-   0,
-   0,
    0
   ],
   "note": ""
@@ -450,14 +450,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   11,
-   9,
-   0,
-   14,
+   10,
+   10,
+   1,
+   15,
    16
   ],
   "waiting": [
-   1,
+   3,
    0,
    0,
    0,
@@ -484,8 +484,8 @@ window.FACILITIES = [
    0,
    5,
    0,
-   3,
-   10
+   2,
+   9
   ],
   "waiting": [
    1,
@@ -513,14 +513,14 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
+   1,
    0,
    10,
    7
   ],
   "waiting": [
-   17,
-   3,
+   19,
+   5,
    1,
    0,
    0,
@@ -575,13 +575,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
+   1,
    0,
-   0,
-   2,
+   3,
    0
   ],
   "waiting": [
-   9,
+   11,
    1,
    0,
    0,
@@ -612,7 +612,7 @@ window.FACILITIES = [
    24
   ],
   "waiting": [
-   11,
+   12,
    2,
    0,
    2,
@@ -674,7 +674,7 @@ window.FACILITIES = [
    5
   ],
   "waiting": [
-   8,
+   9,
    1,
    0,
    0,
@@ -705,9 +705,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   11,
+   12,
    7,
-   4,
+   3,
    1,
    2,
    0
@@ -736,10 +736,10 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   6,
    2,
    3,
-   1,
+   2,
    2,
    0
   ],
@@ -767,9 +767,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   6,
+   9,
    7,
-   3,
+   6,
    1,
    0,
    0
@@ -794,13 +794,13 @@ window.FACILITIES = [
    0,
    0,
    0,
-   1,
+   0,
    0
   ],
   "waiting": [
-   3,
-   0,
+   4,
    1,
+   0,
    0,
    0,
    0
@@ -852,9 +852,9 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
-   0,
-   0,
+   1,
+   2,
+   2,
    0,
    0,
    0
@@ -891,7 +891,7 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    0,
@@ -922,10 +922,10 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   23,
-   7,
+   30,
+   6,
    2,
-   4,
+   3,
    0,
    0
   ],
@@ -946,7 +946,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    null,
    null,
@@ -984,7 +984,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   2,
+   4,
    0,
    0,
    null,
@@ -1016,7 +1016,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    0,
-   2,
+   1,
    0,
    null,
    null,
@@ -1039,7 +1039,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   2,
    0,
    null,
    null,
@@ -1070,14 +1070,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    null,
    null,
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
@@ -1140,7 +1140,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    0,
-   0,
+   1,
    0,
    null,
    null,
@@ -1170,7 +1170,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   2,
+   3,
    0,
    0,
    null,
@@ -1294,9 +1294,9 @@ window.FACILITIES = [
    4
   ],
   "waiting": [
-   17,
+   19,
    1,
-   0,
+   1,
    0,
    0,
    0
@@ -1356,7 +1356,7 @@ window.FACILITIES = [
    8
   ],
   "waiting": [
-   2,
+   5,
    2,
    0,
    0,
@@ -1387,7 +1387,7 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   18,
+   24,
    0,
    1,
    0,
@@ -1412,14 +1412,14 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   17,
-   7,
+   18,
+   6,
    0,
    11
   ],
   "waiting": [
-   10,
-   2,
+   11,
+   3,
    0,
    0,
    0,
@@ -1442,15 +1442,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
-   0,
-   0,
    1,
+   0,
+   0,
+   2,
    21
   ],
   "waiting": [
-   7,
-   1,
+   8,
+   0,
    3,
    4,
    0,
@@ -1480,8 +1480,8 @@ window.FACILITIES = [
    9
   ],
   "waiting": [
-   13,
-   10,
+   15,
+   12,
    2,
    0,
    0,
@@ -1505,13 +1505,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    8,
-   1,
+   0,
    1,
    0,
    4
   ],
   "waiting": [
-   2,
+   4,
    0,
    0,
    0,
@@ -1542,7 +1542,7 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   2,
+   3,
    1,
    0,
    2,
@@ -1566,8 +1566,8 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
-   1,
+   2,
+   4,
    0,
    0,
    0
@@ -1604,7 +1604,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   6,
    1,
    2,
    2,
@@ -1660,13 +1660,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    0,
    3,
    3
   ],
   "waiting": [
-   9,
+   15,
    0,
    0,
    3,
@@ -1697,9 +1697,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   2,
+   5,
    3,
-   3,
+   4,
    1,
    1,
    2
@@ -1721,7 +1721,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   2,
+   1,
    0,
    0,
    0,
@@ -1759,7 +1759,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   5,
+   6,
    1,
    0,
    0,
@@ -1790,11 +1790,11 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   7,
-   3,
+   8,
+   4,
    0,
    0,
-   2,
+   1,
    0
   ],
   "note": ""
@@ -1846,7 +1846,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   3,
+   2,
    null,
    null,
    null
@@ -1877,7 +1877,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    null,
    null,
    null
@@ -1906,7 +1906,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
+   0,
    0,
    1,
    null,
@@ -1945,7 +1945,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    null,
@@ -2038,8 +2038,8 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
-   7,
+   6,
+   6,
    2,
    0,
    2,
@@ -2069,8 +2069,8 @@ window.FACILITIES = [
    12
   ],
   "waiting": [
-   3,
-   4,
+   5,
+   5,
    0,
    1,
    0,
@@ -2100,7 +2100,7 @@ window.FACILITIES = [
    21
   ],
   "waiting": [
-   7,
+   11,
    2,
    1,
    2,
@@ -2124,15 +2124,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    0,
    0,
    5
   ],
   "waiting": [
-   11,
-   6,
+   18,
+   4,
    0,
    2,
    0,
@@ -2156,9 +2156,9 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   4,
+   5,
    0,
-   1,
+   0,
    2
   ],
   "waiting": [
@@ -2217,21 +2217,21 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   3,
-   3,
+   2,
+   2,
    0,
    4,
    2
   ],
   "waiting": [
    3,
-   3,
-   3,
+   2,
+   2,
    0,
    0,
    0
   ],
-  "note": "1〜2歳は合算で空き3人 1〜2歳は合算で待機3人"
+  "note": "1〜2歳は合算で空き2人 1〜2歳は合算で待機2人"
  },
  {
   "name": "宇品東保育園",
@@ -2255,7 +2255,7 @@ window.FACILITIES = [
    6
   ],
   "waiting": [
-   7,
+   9,
    3,
    0,
    3,
@@ -2279,14 +2279,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
+   2,
    0,
    8,
    6,
    9
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    0,
@@ -2379,10 +2379,10 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   20,
-   6,
+   25,
+   7,
    2,
-   5,
+   4,
    1,
    0
   ],
@@ -2404,7 +2404,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   4,
+   6,
    null,
    null,
    null
@@ -2442,7 +2442,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    4,
-   0,
+   1,
    0,
    null,
    null,
@@ -2465,19 +2465,19 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   4,
    0,
    0,
    0,
    0
   ],
   "waiting": [
-   19,
+   25,
    5,
-   0,
+   1,
    4,
    0,
-   2
+   1
   ],
   "note": ""
  },
@@ -2503,9 +2503,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   9,
-   4,
-   1,
+   14,
+   3,
+   0,
    2,
    0,
    0
@@ -2534,7 +2534,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   10,
+   15,
    4,
    0,
    0,
@@ -2558,17 +2558,17 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
    1,
-   0,
+   1,
+   1,
    0,
    1
   ],
   "waiting": [
-   8,
-   5,
+   9,
+   6,
    0,
-   0,
+   1,
    1,
    0
   ],
@@ -2593,12 +2593,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0
+   1
   ],
   "waiting": [
-   4,
+   3,
    6,
-   1,
+   0,
    2,
    0,
    1
@@ -2620,7 +2620,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -2628,7 +2628,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    6,
-   4,
+   3,
    1,
    1,
    0,
@@ -2650,15 +2650,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
-   1,
-   1,
+   2,
+   0,
+   0,
    null,
    null,
    null
   ],
   "waiting": [
-   12,
+   13,
    3,
    0,
    null,
@@ -2715,9 +2715,9 @@ window.FACILITIES = [
    null,
    null,
    0,
-   1,
-   1,
-   1
+   2,
+   0,
+   0
   ],
   "waiting": [
    null,
@@ -2743,7 +2743,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
+   0,
    0,
    null,
    null,
@@ -2775,9 +2775,9 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
+   0,
    1,
-   1,
-   1,
+   0,
    4,
    2
   ],
@@ -2813,7 +2813,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   6,
+   7,
    14,
    2,
    4,
@@ -2836,7 +2836,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
+   1,
    0,
    0,
    0,
@@ -2845,10 +2845,10 @@ window.FACILITIES = [
   ],
   "waiting": [
    4,
+   1,
    3,
-   4,
-   3,
-   3,
+   2,
+   2,
    0
   ],
   "note": ""
@@ -2875,7 +2875,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    1,
@@ -2907,7 +2907,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    6,
-   3,
+   2,
    2,
    2,
    4,
@@ -2937,9 +2937,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
+   20,
    16,
-   17,
-   7,
+   9,
    16,
    11,
    4
@@ -3022,7 +3022,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
+   1,
    0,
    0,
    0,
@@ -3086,7 +3086,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   2,
+   3,
    null,
    null,
    null
@@ -3115,9 +3115,9 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
-   3,
    0,
+   3,
+   1,
    null,
    null,
    null
@@ -3146,15 +3146,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
-   2,
+   0,
+   0,
    0,
    null,
    null,
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
@@ -3179,7 +3179,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    null,
    null,
    null
@@ -3216,8 +3216,8 @@ window.FACILITIES = [
    7
   ],
   "waiting": [
-   4,
-   4,
+   6,
+   5,
    1,
    2,
    0,
@@ -3272,13 +3272,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    3,
-   7,
+   6,
    3,
    15,
    19
   ],
   "waiting": [
-   3,
+   8,
    0,
    0,
    0,
@@ -3303,16 +3303,16 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   2,
+   3,
    0,
    0,
    6
   ],
   "waiting": [
-   6,
-   4,
+   10,
+   5,
    1,
-   2,
+   3,
    1,
    0
   ],
@@ -3335,12 +3335,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0,
+   2,
    0,
    7
   ],
   "waiting": [
-   12,
+   14,
    1,
    1,
    0,
@@ -3366,12 +3366,12 @@ window.FACILITIES = [
    0,
    0,
    1,
-   1,
-   6,
-   5
+   0,
+   2,
+   4
   ],
   "waiting": [
-   6,
+   8,
    0,
    0,
    0,
@@ -3398,13 +3398,13 @@ window.FACILITIES = [
    0,
    0,
    0,
-   7,
+   6,
    10
   ],
   "waiting": [
-   6,
-   3,
+   7,
    4,
+   5,
    1,
    0,
    0
@@ -3428,13 +3428,13 @@ window.FACILITIES = [
    0,
    0,
    0,
+   0,
    1,
-   2,
    1
   ],
   "waiting": [
-   43,
-   10,
+   47,
+   8,
    6,
    0,
    0,
@@ -3457,14 +3457,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   2,
-   8,
+   1,
+   7,
    1,
    10,
-   16
+   17
   ],
   "waiting": [
-   4,
+   5,
    0,
    0,
    0,
@@ -3487,15 +3487,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
+   1,
    0,
-   0,
-   8,
+   7,
    null,
    null,
    null
   ],
   "waiting": [
-   5,
+   7,
    1,
    0,
    null,
@@ -3518,8 +3518,8 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
    1,
+   2,
    0,
    1,
    0,
@@ -3552,16 +3552,16 @@ window.FACILITIES = [
    0,
    0,
    0,
-   1,
+   0,
    0,
    0
   ],
   "waiting": [
-   8,
+   9,
    0,
-   2,
+   3,
    0,
-   0,
+   1,
    1
   ],
   "note": ""
@@ -3588,8 +3588,8 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
+   2,
    1,
-   0,
    0,
    null,
    null,
@@ -3615,8 +3615,8 @@ window.FACILITIES = [
    null,
    null,
    1,
-   3,
-   3
+   2,
+   0
   ],
   "waiting": [
    null,
@@ -3643,14 +3643,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    0,
    0,
    0
   ],
   "waiting": [
-   5,
+   6,
    0,
    0,
    0,
@@ -3681,7 +3681,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   1,
+   3,
    1,
    0,
    null,
@@ -3712,7 +3712,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   17,
+   19,
    3,
    0,
    0,
@@ -3767,11 +3767,11 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   7,
+   2,
    0,
-   2,
-   2,
-   6
+   0,
+   0,
+   0
   ],
   "waiting": [
    0,
@@ -3800,12 +3800,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0,
+   1,
    0,
    0
   ],
   "waiting": [
-   22,
+   24,
    7,
    3,
    3,
@@ -3836,9 +3836,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   10,
+   11,
    2,
-   2,
+   3,
    0,
    0,
    0
@@ -3859,7 +3859,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   4,
+   3,
    4,
    2,
    2,
@@ -3892,14 +3892,14 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
+   1,
    0,
    0,
-   0,
-   0
+   1
   ],
   "waiting": [
-   8,
-   0,
+   9,
+   1,
    4,
    1,
    0,
@@ -3923,7 +3923,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    1,
    0,
    6
@@ -3960,7 +3960,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   2,
+   3,
    3,
    1,
    0,
@@ -3985,16 +3985,16 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   2,
+   3,
    0,
    0,
    0
   ],
   "waiting": [
-   3,
+   4,
    0,
    0,
-   1,
+   0,
    0,
    0
   ],
@@ -4022,7 +4022,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    0,
@@ -4053,7 +4053,7 @@ window.FACILITIES = [
    3
   ],
   "waiting": [
-   1,
+   2,
    0,
    1,
    0,
@@ -4115,9 +4115,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   23,
-   8,
-   1,
+   24,
+   7,
+   0,
    0,
    1,
    1
@@ -4146,7 +4146,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   8,
+   9,
    1,
    1,
    0,
@@ -4177,7 +4177,7 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   6,
+   10,
    4,
    1,
    0,
@@ -4208,9 +4208,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   1,
-   4,
-   7,
+   3,
+   3,
+   6,
    0,
    0,
    0
@@ -4235,7 +4235,7 @@ window.FACILITIES = [
    null,
    null,
    4,
-   0,
+   1,
    1
   ],
   "waiting": [
@@ -4357,7 +4357,7 @@ window.FACILITIES = [
   "vacancy": [
    null,
    null,
-   2,
+   0,
    0,
    0,
    0
@@ -4367,7 +4367,7 @@ window.FACILITIES = [
    null,
    0,
    4,
-   1,
+   0,
    1
   ],
   "note": ""
@@ -4395,7 +4395,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    6,
-   3,
+   4,
    6,
    1,
    1,
@@ -4417,16 +4417,16 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
    0,
-   3,
+   1,
+   2,
    1,
    1,
    0
   ],
   "waiting": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -4456,11 +4456,11 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   7,
    2,
+   0,
+   0,
    1,
-   0,
-   0,
    0
   ],
   "note": ""
@@ -4489,7 +4489,7 @@ window.FACILITIES = [
   "waiting": [
    null,
    5,
-   1,
+   0,
    6,
    8,
    1
@@ -4510,11 +4510,11 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
+   1,
    0,
    0,
    0,
-   0,
-   2,
+   4,
    0
   ],
   "waiting": [
@@ -4549,11 +4549,11 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   10,
-   5,
+   11,
+   3,
    4,
    2,
-   1,
+   2,
    0
   ],
   "note": ""
@@ -4580,8 +4580,8 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   1,
-   4,
+   2,
+   3,
    1,
    0,
    1,
@@ -4604,7 +4604,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    null,
-   1,
+   0,
    0,
    0,
    0,
@@ -4612,8 +4612,8 @@ window.FACILITIES = [
   ],
   "waiting": [
    null,
-   0,
-   2,
+   1,
+   1,
    0,
    0,
    0
@@ -4637,7 +4637,7 @@ window.FACILITIES = [
    null,
    0,
    1,
-   0,
+   1,
    1,
    3
   ],
@@ -4673,7 +4673,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   1,
+   2,
    1,
    0,
    0,
@@ -4697,8 +4697,8 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
+   2,
    0,
-   1,
    null,
    null,
    null
@@ -4797,7 +4797,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   2,
+   1,
    0,
    0,
    null,
@@ -4820,7 +4820,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   4,
+   1,
    2,
    1,
    null,
@@ -4859,7 +4859,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
@@ -4883,14 +4883,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
    1,
+   0,
    null,
    null,
    null
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    null,
@@ -4915,7 +4915,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    null,
    null,
    null
@@ -4975,9 +4975,9 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
+   2,
    1,
-   0,
-   1,
+   2,
    null,
    null,
    null
@@ -5037,15 +5037,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
-   1,
-   4,
+   0,
+   3,
+   3,
    null,
    null,
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
@@ -5070,13 +5070,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   2,
    null,
    null,
    null
   ],
   "waiting": [
-   1,
+   0,
    0,
    0,
    null,
@@ -5099,7 +5099,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
+   0,
    0,
    2,
    null,
@@ -5134,12 +5134,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0,
-   0
+   1,
+   5
   ],
   "waiting": [
-   25,
-   2,
+   27,
+   3,
    6,
    2,
    0,
@@ -5169,9 +5169,9 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   0,
-   0,
    1,
+   0,
+   2,
    0,
    0,
    0
@@ -5231,7 +5231,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   5,
+   6,
    4,
    1,
    0,
@@ -5263,7 +5263,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    8,
-   5,
+   7,
    7,
    1,
    1,
@@ -5285,15 +5285,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
+   2,
    0,
-   1,
-   1,
+   0,
    0,
    1,
    0
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    1,
@@ -5324,7 +5324,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    null,
@@ -5355,8 +5355,8 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
-   4,
+   5,
+   3,
    3,
    3,
    1,
@@ -5382,14 +5382,14 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0,
+   1,
    4
   ],
   "waiting": [
-   16,
-   0,
-   2,
+   21,
    1,
+   2,
+   0,
    0,
    0
   ],
@@ -5417,8 +5417,8 @@ window.FACILITIES = [
    3
   ],
   "waiting": [
-   8,
-   0,
+   9,
+   1,
    0,
    0,
    0,
@@ -5448,7 +5448,7 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   7,
+   8,
    1,
    7,
    3,
@@ -5479,7 +5479,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   1,
+   0,
    1,
    0,
    null,
@@ -5510,7 +5510,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   2,
+   1,
    1,
    0,
    null,
@@ -5543,7 +5543,7 @@ window.FACILITIES = [
   "waiting": [
    3,
    4,
-   3,
+   2,
    1,
    0,
    0
@@ -5634,8 +5634,8 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   10,
-   3,
+   12,
+   2,
    0,
    null,
    null,
@@ -5690,13 +5690,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
+   1,
    null,
    null,
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
@@ -5721,17 +5721,17 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0
   ],
   "waiting": [
-   17,
-   9,
-   0,
+   19,
+   10,
    1,
-   5,
+   2,
+   6,
    0
   ],
   "note": ""
@@ -5752,13 +5752,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    0,
    1,
    6
   ],
   "waiting": [
-   15,
+   18,
    3,
    0,
    2,
@@ -5785,13 +5785,13 @@ window.FACILITIES = [
    0,
    0,
    0,
-   3,
+   0,
    0
   ],
   "waiting": [
-   2,
+   1,
    0,
-   0,
+   1,
    0,
    0,
    0
@@ -5874,7 +5874,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
+   1,
    0,
    0,
    0,
@@ -5913,7 +5913,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   3,
+   5,
    2,
    0,
    1,
@@ -5944,9 +5944,9 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   6,
+   9,
    3,
-   1,
+   0,
    1,
    1,
    0
@@ -6029,7 +6029,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   0,
+   1,
    0,
    0,
    null,
@@ -6038,7 +6038,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    0,
-   1,
+   0,
    0,
    null,
    null,
@@ -6068,7 +6068,7 @@ window.FACILITIES = [
    3
   ],
   "waiting": [
-   7,
+   9,
    0,
    0,
    0,
@@ -6186,13 +6186,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
+   1,
    0,
-   0,
-   3,
+   2,
    13
   ],
   "waiting": [
-   6,
+   9,
    1,
    1,
    0,
@@ -6223,8 +6223,8 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   15,
-   1,
+   18,
+   3,
    3,
    0,
    0,
@@ -6316,9 +6316,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   44,
-   8,
-   2,
+   46,
+   7,
+   4,
    0,
    0,
    0
@@ -6347,7 +6347,7 @@ window.FACILITIES = [
    15
   ],
   "waiting": [
-   7,
+   11,
    3,
    1,
    0,
@@ -6410,7 +6410,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    13,
-   1,
+   4,
    null,
    null,
    null,
@@ -6440,9 +6440,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   15,
+   18,
    8,
-   1,
+   2,
    2,
    0,
    0
@@ -6471,9 +6471,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   15,
-   4,
-   2,
+   16,
+   3,
+   3,
    0,
    0,
    0
@@ -6498,11 +6498,11 @@ window.FACILITIES = [
    0,
    0,
    2,
-   1,
+   2,
    7
   ],
   "waiting": [
-   7,
+   8,
    2,
    1,
    1,
@@ -6525,18 +6525,18 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
+   1,
    0,
-   1,
-   1,
-   1,
+   0,
+   0,
    0,
    0
   ],
   "waiting": [
-   6,
-   2,
-   0,
+   5,
    1,
+   0,
+   0,
    0,
    0
   ],
@@ -6557,7 +6557,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
+   1,
    0,
    null,
    null,
@@ -6597,7 +6597,7 @@ window.FACILITIES = [
   "waiting": [
    5,
    1,
-   2,
+   1,
    0,
    1,
    3
@@ -6626,7 +6626,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   13,
+   15,
    1,
    8,
    0,
@@ -6657,11 +6657,11 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   2,
-   0,
+   3,
    0,
    1,
-   3,
+   1,
+   2,
    0
   ],
   "note": ""
@@ -6688,7 +6688,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   2,
+   3,
    2,
    3,
    1,
@@ -6715,11 +6715,11 @@ window.FACILITIES = [
    0,
    0,
    0,
-   1,
+   0,
    0
   ],
   "waiting": [
-   11,
+   13,
    5,
    3,
    2,
@@ -6750,7 +6750,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    null,
@@ -6781,7 +6781,7 @@ window.FACILITIES = [
    6
   ],
   "waiting": [
-   7,
+   9,
    0,
    0,
    0,
@@ -6843,9 +6843,9 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   5,
+   8,
    4,
-   3,
+   4,
    0,
    0,
    null
@@ -6907,7 +6907,7 @@ window.FACILITIES = [
   "waiting": [
    2,
    1,
-   1,
+   2,
    0,
    0,
    0
@@ -6936,9 +6936,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
+   6,
    2,
-   2,
-   2,
+   3,
    0,
    0,
    0
@@ -6969,7 +6969,7 @@ window.FACILITIES = [
   "waiting": [
    2,
    2,
-   0,
+   1,
    0,
    0,
    0
@@ -6998,7 +6998,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   9,
+   7,
    2,
    1,
    0,
@@ -7029,10 +7029,10 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   5,
    1,
    2,
-   2,
+   1,
    0,
    0
   ],
@@ -7060,7 +7060,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   1,
+   0,
    0,
    0,
    null,
@@ -7083,8 +7083,8 @@ window.FACILITIES = [
   "approx": true,
   "over3": null,
   "vacancy": [
-   1,
-   5,
+   0,
+   4,
    0,
    3,
    3,
@@ -7122,9 +7122,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   6,
+   9,
    3,
-   1,
+   2,
    0,
    0,
    0
@@ -7153,9 +7153,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   1,
    2,
-   4,
+   3,
+   3,
    0,
    0,
    0
@@ -7180,11 +7180,11 @@ window.FACILITIES = [
    0,
    0,
    0,
-   2,
-   4
+   0,
+   5
   ],
   "waiting": [
-   4,
+   7,
    2,
    0,
    0,
@@ -7215,7 +7215,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
@@ -7246,9 +7246,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   23,
+   26,
    3,
-   4,
+   3,
    2,
    0,
    2
@@ -7271,15 +7271,15 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
    0,
-   4,
-   1
+   0,
+   5,
+   0
   ],
   "waiting": [
-   21,
+   24,
    5,
-   4,
+   5,
    0,
    0,
    0
@@ -7301,14 +7301,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
-   0,
-   0,
+   2,
+   1,
+   1,
    0,
    0
   ],
   "waiting": [
-   2,
+   3,
    0,
    0,
    0,
@@ -7333,15 +7333,15 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
+   1,
    0,
    0,
    0
   ],
   "waiting": [
-   18,
+   23,
    3,
-   2,
+   0,
    0,
    2,
    0
@@ -7370,8 +7370,8 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   15,
-   6,
+   16,
+   5,
    2,
    1,
    1,
@@ -7395,17 +7395,17 @@ window.FACILITIES = [
   "vacancy": [
    1,
    2,
-   11,
+   12,
    8,
    8,
    5
   ],
   "waiting": [
+   1,
    0,
    0,
    0,
-   0,
-   0,
+   1,
    0
   ],
   "note": ""
@@ -7456,7 +7456,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    null,
-   0,
+   1,
    1,
    3,
    1,
@@ -7464,7 +7464,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    null,
-   0,
+   1,
    0,
    0,
    0,
@@ -7494,7 +7494,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   1,
+   0,
    0,
    0,
    0,
@@ -7561,8 +7561,8 @@ window.FACILITIES = [
    2
   ],
   "waiting": [
-   5,
-   2,
+   4,
+   1,
    0,
    0,
    0,
@@ -7592,7 +7592,7 @@ window.FACILITIES = [
    22
   ],
   "waiting": [
-   8,
+   7,
    0,
    0,
    0,
@@ -7617,15 +7617,15 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
+   1,
    0,
    8,
    10
   ],
   "waiting": [
+   7,
    3,
-   3,
-   1,
+   2,
    0,
    1,
    0
@@ -7648,7 +7648,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    0,
    1,
    1
@@ -7678,15 +7678,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    2,
    3,
    10,
    0
   ],
   "waiting": [
-   3,
-   1,
+   4,
+   0,
    0,
    0,
    0,
@@ -7708,15 +7708,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
    0,
-   5,
+   0,
+   4,
    1,
    0,
    4
   ],
   "waiting": [
-   4,
+   3,
    0,
    0,
    0,
@@ -7748,10 +7748,10 @@ window.FACILITIES = [
   ],
   "waiting": [
    6,
-   4,
-   4,
+   5,
+   5,
    2,
-   2,
+   3,
    0
   ],
   "note": ""
@@ -7772,13 +7772,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    0,
    1,
    2
   ],
   "waiting": [
-   3,
+   4,
    0,
    0,
    0,
@@ -7803,13 +7803,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   2,
+   3,
    0,
    10,
    8
   ],
   "waiting": [
-   7,
+   10,
    0,
    0,
    1,
@@ -7834,15 +7834,15 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   4,
+   1,
    0,
-   0,
+   1,
    0
   ],
   "waiting": [
-   2,
+   1,
    3,
-   4,
+   1,
    0,
    0,
    0
@@ -7866,8 +7866,8 @@ window.FACILITIES = [
    0,
    0,
    0,
-   2,
-   1,
+   0,
+   0,
    0
   ],
   "waiting": [
@@ -7902,9 +7902,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   11,
+   10,
    13,
-   4,
+   3,
    0,
    3,
    6
@@ -7933,9 +7933,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   19,
+   24,
    9,
-   7,
+   6,
    6,
    1,
    1
@@ -7966,7 +7966,7 @@ window.FACILITIES = [
   "waiting": [
    8,
    5,
-   3,
+   2,
    0,
    0,
    0
@@ -7988,15 +7988,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
-   6,
+   0,
+   8,
    null,
    null,
    null
   ],
   "waiting": [
+   2,
    1,
-   0,
    0,
    null,
    null,
@@ -8049,7 +8049,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
+   0,
    0,
    1,
    0,
@@ -8088,8 +8088,8 @@ window.FACILITIES = [
    7
   ],
   "waiting": [
-   7,
-   4,
+   8,
+   5,
    7,
    2,
    0,
@@ -8112,15 +8112,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   3,
    0,
    0,
-   1,
-   1
+   0,
+   0,
+   0
   ],
   "waiting": [
+   2,
    1,
-   4,
    1,
    0,
    0,
@@ -8151,7 +8151,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    5,
-   5,
+   4,
    0,
    1,
    0,
@@ -8173,7 +8173,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   3,
+   0,
    0,
    0,
    0,
@@ -8181,7 +8181,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   6,
    4,
    1,
    0,
@@ -8206,15 +8206,15 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
+   1,
    1,
    3,
    6
   ],
   "waiting": [
    0,
-   3,
    1,
+   0,
    0,
    0,
    0
@@ -8268,7 +8268,7 @@ window.FACILITIES = [
   "vacancy": [
    null,
    0,
-   0,
+   1,
    3,
    1,
    4
@@ -8297,15 +8297,15 @@ window.FACILITIES = [
   "approx": true,
   "over3": null,
   "vacancy": [
-   1,
    0,
+   1,
    4,
    1,
    4,
    0
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    0,
@@ -8369,7 +8369,7 @@ window.FACILITIES = [
   "waiting": [
    1,
    1,
-   1,
+   2,
    1,
    1,
    0
@@ -8399,7 +8399,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    0,
-   0,
+   1,
    0,
    0,
    1,
@@ -8429,12 +8429,12 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   1,
+   2,
    0,
    0,
    0,
    0,
-   0
+   1
   ],
   "note": ""
  },
@@ -8461,7 +8461,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    4,
-   0,
+   1,
    0,
    0,
    0,
@@ -8522,7 +8522,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   8,
+   11,
    3,
    1,
    0,
@@ -8553,7 +8553,7 @@ window.FACILITIES = [
    4
   ],
   "waiting": [
-   7,
+   9,
    0,
    0,
    2,
@@ -8576,7 +8576,7 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
+   0,
    0,
    0,
    5,
@@ -8584,9 +8584,9 @@ window.FACILITIES = [
    1
   ],
   "waiting": [
-   0,
-   2,
-   2,
+   1,
+   3,
+   3,
    0,
    0,
    0
@@ -8615,7 +8615,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    0,
@@ -8646,7 +8646,7 @@ window.FACILITIES = [
    3
   ],
   "waiting": [
-   7,
+   5,
    3,
    1,
    0,
@@ -8770,7 +8770,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   2,
+   3,
    0,
    0,
    null,
@@ -8795,7 +8795,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   2,
+   1,
    null,
    null,
    null
@@ -8832,7 +8832,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   3,
+   5,
    1,
    0,
    null,
@@ -8889,13 +8889,13 @@ window.FACILITIES = [
    0,
    0,
    0,
-   1,
+   2,
    5,
    8
   ],
   "waiting": [
    1,
-   2,
+   1,
    0,
    0,
    0,
@@ -8926,13 +8926,13 @@ window.FACILITIES = [
   ],
   "waiting": [
    null,
-   0,
+   2,
    0,
    0,
    0,
    0
   ],
-  "note": "満1歳以上から受入れ（()内は満1歳の0歳児の人数） 1歳待機「0(1)」"
+  "note": "満1歳以上から受入れ（()内は満1歳の0歳児の人数） 1歳待機「2(2)」"
  },
  {
   "name": "船越南部保育園",
@@ -8956,7 +8956,7 @@ window.FACILITIES = [
    7
   ],
   "waiting": [
-   19,
+   20,
    4,
    2,
    0,
@@ -8980,14 +8980,14 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
+   0,
    1,
-   2,
    1,
    1,
    4
   ],
   "waiting": [
-   5,
+   7,
    0,
    0,
    0,
@@ -9049,7 +9049,7 @@ window.FACILITIES = [
    4
   ],
   "waiting": [
-   14,
+   15,
    4,
    2,
    0,
@@ -9072,9 +9072,9 @@ window.FACILITIES = [
   "approx": true,
   "over3": null,
   "vacancy": [
-   1,
    0,
-   2,
+   0,
+   1,
    5,
    5,
    5
@@ -9143,7 +9143,7 @@ window.FACILITIES = [
   ],
   "waiting": [
    null,
-   2,
+   3,
    0,
    0,
    0,
@@ -9166,15 +9166,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    null,
-   0,
-   3,
+   1,
+   4,
    5,
    10,
    10
   ],
   "waiting": [
    null,
-   1,
+   0,
    0,
    0,
    0,
@@ -9200,12 +9200,12 @@ window.FACILITIES = [
    0,
    2,
    0,
-   8,
-   9
+   3,
+   4
   ],
   "waiting": [
    null,
-   3,
+   5,
    0,
    0,
    0,
@@ -9259,7 +9259,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    null,
-   0,
+   1,
    2,
    0,
    1,
@@ -9267,9 +9267,9 @@ window.FACILITIES = [
   ],
   "waiting": [
    null,
-   1,
+   2,
    0,
-   4,
+   3,
    0,
    0
   ],
@@ -9297,7 +9297,7 @@ window.FACILITIES = [
    10
   ],
   "waiting": [
-   12,
+   13,
    1,
    0,
    0,
@@ -9321,7 +9321,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    null,
-   2,
+   1,
    1,
    0,
    0,
@@ -9354,12 +9354,12 @@ window.FACILITIES = [
    0,
    0,
    1,
-   2,
+   1,
    10,
    10
   ],
   "waiting": [
-   12,
+   15,
    3,
    1,
    0,
@@ -9383,15 +9383,15 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    null,
-   1,
-   1,
-   0,
-   0,
+   2,
+   3,
+   2,
+   2,
    0
   ],
   "waiting": [
    null,
-   3,
+   4,
    0,
    0,
    0,
@@ -9446,15 +9446,15 @@ window.FACILITIES = [
   "vacancy": [
    null,
    0,
-   5,
+   2,
    0,
-   4,
+   3,
    0
   ],
   "waiting": [
    null,
    4,
-   0,
+   1,
    0,
    0,
    0
@@ -9477,13 +9477,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
-   0,
+   1,
+   1,
    10,
    10
   ],
   "waiting": [
-   28,
+   39,
    4,
    1,
    0,
@@ -9508,14 +9508,14 @@ window.FACILITIES = [
   "vacancy": [
    null,
    0,
-   3,
+   4,
    0,
    0,
    0
   ],
   "waiting": [
    null,
-   14,
+   15,
    0,
    0,
    0,
@@ -9569,7 +9569,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
+   1,
    0,
    2,
    0,
@@ -9600,7 +9600,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    null,
    null,
@@ -9631,7 +9631,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -9669,8 +9669,8 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
+   4,
    2,
-   3,
    1,
    1,
    1,
@@ -9818,7 +9818,7 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    null,
    null,
    null
@@ -9851,7 +9851,7 @@ window.FACILITIES = [
    null,
    null,
    3,
-   8,
+   2,
    5
   ],
   "waiting": [
@@ -9880,10 +9880,10 @@ window.FACILITIES = [
   "vacancy": [
    0,
    7,
-   6,
-   2,
+   5,
    1,
-   0
+   1,
+   1
   ],
   "waiting": [
    2,
@@ -9912,12 +9912,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   0,
-   0,
-   0
+   2,
+   2,
+   5
   ],
   "waiting": [
-   5,
+   7,
    2,
    0,
    0,
@@ -9949,15 +9949,15 @@ window.FACILITIES = [
    0,
    4,
    0,
-   1,
+   0,
    0
   ],
   "waiting": [
+   4,
    0,
    0,
    0,
-   0,
-   2,
+   1,
    2
   ],
   "note": ""
@@ -9984,8 +9984,8 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   3,
    4,
+   3,
    2,
    3,
    6,
@@ -10015,9 +10015,9 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   5,
+   2,
    1,
-   0,
    0,
    0,
    0
@@ -10040,15 +10040,15 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   0,
+   1,
    0,
    0,
    0
   ],
   "waiting": [
-   8,
+   12,
    1,
-   4,
+   6,
    2,
    0,
    1
@@ -10077,7 +10077,7 @@ window.FACILITIES = [
    0
   ],
   "waiting": [
-   4,
+   3,
    0,
    0,
    0,
@@ -10102,13 +10102,13 @@ window.FACILITIES = [
   "vacancy": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0
   ],
   "waiting": [
-   14,
+   15,
    4,
    1,
    2,
@@ -10166,12 +10166,12 @@ window.FACILITIES = [
    0,
    0,
    0,
-   1,
+   2,
    1
   ],
   "waiting": [
-   19,
-   2,
+   21,
+   3,
    0,
    2,
    0,
@@ -10294,7 +10294,7 @@ window.FACILITIES = [
    null
   ],
   "waiting": [
-   0,
+   2,
    0,
    0,
    null,
@@ -10318,8 +10318,8 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
+   1,
    2,
-   3,
    null,
    null,
    null
@@ -10349,7 +10349,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   0,
+   1,
    1,
    null,
    null,
@@ -10380,7 +10380,7 @@ window.FACILITIES = [
   "over3": null,
   "vacancy": [
    0,
-   1,
+   0,
    0,
    null,
    null,
@@ -10441,15 +10441,15 @@ window.FACILITIES = [
   "approx": false,
   "over3": null,
   "vacancy": [
-   1,
    0,
-   1,
+   0,
+   0,
    null,
    null,
    null
   ],
   "waiting": [
-   0,
+   1,
    0,
    0,
    null,
