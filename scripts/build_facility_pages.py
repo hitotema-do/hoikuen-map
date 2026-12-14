@@ -17,6 +17,11 @@ from urllib.parse import quote
 
 from build_ward_pages import BASE, WARDS, TYPES, COUNTER, OFFICIAL, e, load
 
+# 数え係のページ名は「en-0008」「en-index」にする（区のページの index と分けるため）
+_PAGE_EXPR = 'var page = decodeURIComponent(location.pathname.split("/").pop().replace(/\\.html$/, "")) || "index";'
+assert _PAGE_EXPR in COUNTER
+COUNTER = COUNTER.replace(_PAGE_EXPR, 'var page = "en-" + (location.pathname.split("/").pop().replace(/\\.html$/, "") || "index");')
+
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 OUT = WEB / "en"
