@@ -114,8 +114,20 @@ def page(title, desc, url, body):
 """
 
 
+def facility_ids():
+    """園のページ（web/en/）の番号。build_facility_pages.py が先に作っておく"""
+    p = ROOT / "data" / "en_ids.json"
+    if not p.exists():
+        return {}
+    return {k: v["id"] for k, v in json.loads(p.read_text(encoding="utf-8"))["en"].items()}
+
+
 def main():
     info, fac = load()
+    ids = facility_ids()
+    def fname(f):
+        n = ids.get(f"{f['ward']}|{f['name']}")
+        return f'<a href="../en/{n:04d}.html">{e(f["name"])}</a>' if n else e(f["name"])
     when = f"{info['asOf']}時点・{info['entry']}入所分"
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.html"):
@@ -133,7 +145,7 @@ def main():
         desc = (f"広島市{ward}の保育園・認定こども園など{len(fs)}施設の空き状況（{when}）。"
                 f"0歳の空きがある施設は{n_open[0]}、1歳は{n_open[1]}、2歳は{n_open[2]}。年齢ごとの空き人数を一覧と地図で見られます（非公式・毎月更新）。")
         rows = "".join(
-            f'<tr><td>{e(f["name"])}<span class="t">{e(f["type"])}'
+            f'<tr><td>{fname(f)}<span class="t">{e(f["type"])}'
             + (f'・{e(f["note"])}' if f.get("note") else "") + "</span></td>"
             + "".join(cell(v) for v in f["vacancy"]) + "</tr>" for f in fs)
         body = f"""  <p class="crumb"><a href="../">保育園空きマップ</a> ＞ <a href="./">区から探す</a></p>
@@ -148,7 +160,7 @@ def main():
   <p><a class="btn" href="../?from=ku&amp;ward={quote(ward)}">{ward}の空きを地図で見る</a></p>
   <p class="small">地図では、年齢を選ぶと空き人数が数字入りのピンで出ます。無料・登録不要です。</p>
   <h2>施設ごとの空き人数（{e(info['entry'])}入所分）</h2>
-  <p class="small">数字は空き人数。「−」はその年齢を受け入れていない施設です。表は横に動かせます。</p>
+  <p class="small">数字は空き人数。「−」はその年齢を受け入れていない施設です。表は横に動かせます。施設の名前を押すと、住所・電話などが分かります。</p>
   <div class="tbl"><table>
     <thead><tr><th>施設名</th><th>0歳</th><th>1歳</th><th>2歳</th><th>3歳</th><th>4歳</th><th>5歳</th></tr></thead>
     <tbody>{rows}</tbody>
@@ -172,6 +184,7 @@ def main():
     <tbody>{''.join(lines)}</tbody>
   </table></div>
   <p class="small">数字は施設の数です。区の名前を押すと、施設ごとの空き人数が分かります。</p>
+  <p><a href="../en/">施設の一覧（名前から探す）</a></p>
   <p><a class="btn" href="../?from=kulist">地図で見る</a></p>"""
     (OUT / "index.html").write_text(page(
         f"広島市の保育園 空き状況（区ごと・{info['entry']}入所分）｜広島市 保育園空きマップ",

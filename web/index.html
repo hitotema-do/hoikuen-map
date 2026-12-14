@@ -444,6 +444,7 @@
       <div>広島市の公式サービスではありません。出典：<a href="https://www.city.hiroshima.lg.jp/living/kosodate/1021251/1025847/1023646.html" target="_blank" rel="noopener">広島市「保育園等の空き状況」</a></div>
       <nav class="foot-links" aria-label="運営情報">
         <a href="ku/">区ごとの空き状況</a>
+        <a href="en/">施設の一覧</a>
         <a href="about.html">このアプリについて</a>
         <a href="privacy.html">プライバシーポリシー</a>
         <a href="contact.html">お問い合わせ</a>
@@ -986,6 +987,14 @@ const linkWard = (() => {
   history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "") + location.hash);
   return WARD_ORDER.includes(w) ? w : null;
 })();
+// 園のページ（en/〇〇.html）のボタンから来たときは、その園の詳しい情報を開いて始める
+const linkFac = (() => {
+  const p = new URLSearchParams(location.search), n = p.get("en");
+  if (!n) return null;
+  p.delete("en");
+  history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : "") + location.hash);
+  return window.FACILITIES.find(f => f.name === n) || null;
+})();
 if (linkWard) {
   wardSel.add(linkWard);
   document.querySelector(`#wardChips [data-value="${linkWard}"]`).setAttribute("aria-pressed", "true");
@@ -1011,6 +1020,7 @@ function fitStart() {
     : window.FACILITIES;
   fitTo(startArea);
   updateList();
+  if (linkFac) showFacility(linkFac);
 }
 if (document.readyState === "complete") fitStart();
 else window.addEventListener("load", fitStart);

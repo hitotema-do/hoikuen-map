@@ -110,6 +110,7 @@ def read_csv(path):
 
 
 from build_ward_pages import main as build_ward_pages
+from build_facility_pages import main as build_facility_pages
 
 
 def main():
@@ -140,6 +141,7 @@ def main():
     list_pdf = sorted((ROOT / "data" / "facility_list").glob("ichiran_*.pdf"))[-1]
     print(f"施設一覧：{list_pdf.name}")
     out, problems = build(vacancy_csv, list_pdf, list(WARDS.values()), None, ROOT / "web" / "data.js", info)
+    build_facility_pages()  # 1園ずつのページ（web/en/）も同じ数字で作り直す（区のページのリンクに番号を使うので先に）
     build_ward_pages()  # 区ごとのページ（web/ku/）も同じ数字で作り直す
 
     prev_csv = latest_previous_csv(month)
