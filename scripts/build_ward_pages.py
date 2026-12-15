@@ -196,6 +196,7 @@ def main():
     urls = keep + [f"{BASE}ku/"] + [f"{BASE}ku/{slug}.html" for _, slug in WARDS]
     sm.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                   + "".join(f"  <url>\n    <loc>{u}</loc>\n  </url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+    sm.with_suffix(".txt").write_text("\n".join(re.findall(r"<loc>(.*?)</loc>", sm.read_text(encoding="utf-8"))) + "\n", encoding="utf-8")  # 同じ一覧の文字版（2026-12-15。xml が読まれないため）
     print(f"区のページ {len(WARDS)} 枚と一覧を作りました（{when}）")
 
 
