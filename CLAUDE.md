@@ -12,5 +12,6 @@
 
 ## ゴミナビとつなぐ（2026-12-17 見本。100案の11位）
 - 園のページの「この施設のある町のごみの日」に、ゴミナビの町のページへのリンクを出す。町を決めきれない園は、ゴミナビの町名の一覧（その区のところ）へ案内する
-- 町名の一覧は `data/gominavi_towns.json`（`scripts/import_gominavi_towns.py` がゴミナビから写す）。ゴミナビが新しい年度に替わったら写し直す
+- 町名の一覧は `data/gominavi_towns.json`（`scripts/import_gominavi_towns.py` がゴミナビから写す。毎月の更新 update_monthly.py でも、公開中のゴミナビから写し直す。読めなければ前の写しのまま）
+- 手で `build_facility_pages.py` を動かしたら、続けて `build_ward_pages.py` も動かす（サイトマップの並びを保つため）
 - 住所から町を決めるのは `scripts/townmatch.py`（ゴミナビにも同じものがある。直すときは両方）

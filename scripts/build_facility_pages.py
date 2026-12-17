@@ -31,13 +31,17 @@ WARD_SLUG = dict(WARDS)
 AGES = range(6)
 GOMINAVI = "https://hitotema-do.github.io/gominavi/"
 GOMI_TOWNS = ROOT / "data" / "gominavi_towns.json"  # import_gominavi_towns.py がゴミナビから写す
-_gomi = json.loads(GOMI_TOWNS.read_text(encoding="utf-8")) if GOMI_TOWNS.exists() else {"wards": []}
-GOMI_WARDS = {w["name"]: w for w in _gomi["wards"]}
 
 
-def gomi_html(f):
+def gomi_wards():
+    """写しは、園のページを作るたびに読む（毎月の更新で、直前に写し直すため）"""
+    g = json.loads(GOMI_TOWNS.read_text(encoding="utf-8")) if GOMI_TOWNS.exists() else {"wards": []}
+    return {w["name"]: w for w in g["wards"]}
+
+
+def gomi_html(f, gw):
     """この園のある町のごみの日（ゴミナビ）へのリンク。町を決めきれないときは、ゴミナビの町名の一覧の区のところへ"""
-    w = GOMI_WARDS.get(f["ward"])
+    w = gw.get(f["ward"])
     if not w:
         return ""
     addrs = [f["address"]] + ([f["over3"]["address"]] if f.get("over3") else [])
@@ -189,7 +193,7 @@ def summary(f):
     return "どの年齢も空きは0人です。"
 
 
-def facility_body(f, info, when, prev, prev_day, same_ward, ids):
+def facility_body(f, info, when, prev, prev_day, same_ward, ids, gw):
     slug = WARD_SLUG[f["ward"]]
     addr = (f"0〜2歳：{e(f['address'])}<br>3〜5歳：{e(f['over3']['address'])}" if f.get("over3")
             else e(f["address"]))
@@ -222,7 +226,7 @@ def facility_body(f, info, when, prev, prev_day, same_ward, ids):
     <tr><th>時間</th><td>{hours}</td></tr>
   </table>
   {note}
-{gomi_html(f)}
+{gomi_html(f, gw)}
   <h2>{f['ward']}で空きのあるほかの施設</h2>
   {other_html}
   <p><a href="../ku/{slug}.html">{f['ward']}の施設をすべて見る</a> ／ <a href="./">施設の一覧</a></p>"""
@@ -241,6 +245,7 @@ def main():
     info, fac = load()
     when = f"{info['asOf']}時点・{info['entry']}入所分"
     ids = assign_ids(fac)
+    gw = gomi_wards()
     prev, prev_day = previous_month(info)
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.html"):
@@ -259,7 +264,7 @@ def main():
                     f"0〜5歳の空き人数、住所・電話・定員・時間をまとめています（非公式・毎月更新）。")
             (OUT / f"{n:04d}.html").write_text(
                 page(title, desc, f"{BASE}en/{n:04d}.html",
-                     facility_body(f, info, when, prev, prev_day, by_ward[w], ids)), encoding="utf-8")
+                     facility_body(f, info, when, prev, prev_day, by_ward[w], ids, gw)), encoding="utf-8")
 
     gone = [v for v in ids.values() if v["id"] not in current]
     for v in gone:
