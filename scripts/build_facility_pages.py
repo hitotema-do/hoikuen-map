@@ -16,6 +16,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from build_ward_pages import BASE, WARDS, TYPES, COUNTER, OFFICIAL, e, load
+from townmatch import find_town
 
 # 数え係のページ名は「en-0008」「en-index」にする（区のページの index と分けるため）
 _PAGE_EXPR = 'var page = decodeURIComponent(location.pathname.split("/").pop().replace(/\\.html$/, "")) || "index";'
@@ -28,6 +29,32 @@ OUT = WEB / "en"
 IDS = ROOT / "data" / "en_ids.json"
 WARD_SLUG = dict(WARDS)
 AGES = range(6)
+GOMINAVI = "https://hitotema-do.github.io/gominavi/"
+GOMI_TOWNS = ROOT / "data" / "gominavi_towns.json"  # import_gominavi_towns.py がゴミナビから写す
+_gomi = json.loads(GOMI_TOWNS.read_text(encoding="utf-8")) if GOMI_TOWNS.exists() else {"wards": []}
+GOMI_WARDS = {w["name"]: w for w in _gomi["wards"]}
+
+
+def gomi_html(f):
+    """この園のある町のごみの日（ゴミナビ）へのリンク。町を決めきれないときは、ゴミナビの町名の一覧の区のところへ"""
+    w = GOMI_WARDS.get(f["ward"])
+    if not w:
+        return ""
+    addrs = [f["address"]] + ([f["over3"]["address"]] if f.get("over3") else [])
+    towns = []
+    for a in addrs:
+        t = find_town(a, f["ward"], w["towns"])
+        if t and t not in towns:
+            towns.append(t)
+    if towns:
+        links = "".join(f'<li><a href="{GOMINAVI}machi/{w["code"]}-{t["id"]}.html?from=hoikuen">{e(t["n"])}のごみの日</a></li>' for t in towns)
+        lead = "この施設のある町の、ごみの収集日の曜日と、祝日・年末年始のお休みが分かります。"
+    else:
+        links = f'<li><a href="{GOMINAVI}machi/?from=hoikuen#w-{w["code"]}">{e(f["ward"])}の町名から、ごみの日を探す</a></li>'
+        lead = "この施設の住所からは町を決めきれなかったため、町名の一覧へご案内します。"
+    return f"""  <h2>この施設のある町のごみの日</h2>
+  <p class="small">{lead}引っ越しを考えている方にどうぞ（広島市ゴミナビ。非公式・無料）。</p>
+  <ul class="links">{links}</ul>"""
 
 
 def key(f):
@@ -195,6 +222,7 @@ def facility_body(f, info, when, prev, prev_day, same_ward, ids):
     <tr><th>時間</th><td>{hours}</td></tr>
   </table>
   {note}
+{gomi_html(f)}
   <h2>{f['ward']}で空きのあるほかの施設</h2>
   {other_html}
   <p><a href="../ku/{slug}.html">{f['ward']}の施設をすべて見る</a> ／ <a href="./">施設の一覧</a></p>"""
