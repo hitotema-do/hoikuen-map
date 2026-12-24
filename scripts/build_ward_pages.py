@@ -30,6 +30,14 @@ def load():
     return info, fac
 
 
+def next_update(info):
+    """「次の更新」の文。市は2月1日・3月1日時点の一覧を出さない（3月分と4月一次の分。市のページに
+    「空き状況リストの更新はありません」とある。2026-12-24 確認）ので、1月1日時点の間は文を変える"""
+    if info["asOf"] in ("1月1日", "2月1日"):
+        return "市の一覧は2月と3月の更新がありません。次の更新は4月の初めごろの見込みです。"
+    return "次の更新は来月の初めです。"
+
+
 def cell(v):
     if v is None:
         return '<td class="na">−</td>'
@@ -150,7 +158,7 @@ def main():
             + "".join(cell(v) for v in f["vacancy"]) + "</tr>" for f in fs)
         body = f"""  <p class="crumb"><a href="../">保育園空きマップ</a> ＞ <a href="./">区から探す</a></p>
   <h1>広島市{ward}の保育園・こども園の空き状況</h1>
-  <p class="asof"><strong>{e(when)}</strong><br>広島市が毎月公開している資料から。次の更新は来月の初めです。</p>
+  <p class="asof"><strong>{e(when)}</strong><br>広島市が公開している資料から。{next_update(info)}</p>
   <div class="sum">
     <div>0歳の空き<b>{n_open[0]}</b>施設</div>
     <div>1歳の空き<b>{n_open[1]}</b>施設</div>

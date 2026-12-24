@@ -15,7 +15,7 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-from build_ward_pages import BASE, WARDS, TYPES, COUNTER, OFFICIAL, e, load
+from build_ward_pages import BASE, WARDS, TYPES, COUNTER, OFFICIAL, e, load, next_update
 from townmatch import find_town
 
 # 数え係のページ名は「en-0008」「en-index」にする（区のページの index と分けるため）
@@ -206,7 +206,7 @@ def facility_body(f, info, when, prev, prev_day, same_ward, ids, gw):
     return f"""  <p class="crumb"><a href="../">保育園空きマップ</a> ＞ <a href="../ku/">区から探す</a> ＞ <a href="../ku/{slug}.html">{f['ward']}</a> ＞ {e(f['name'])}</p>
   <h1>{e(f['name'])}の空き状況</h1>
   <p class="lead">広島市{f['ward']}の{e(f['type'])}です。{when}では、{summary(f)}</p>
-  <p class="asof"><strong>{e(when)}</strong><br>広島市が毎月公開している資料から。次の更新は来月の初めです。</p>
+  <p class="asof"><strong>{e(when)}</strong><br>広島市が公開している資料から。{next_update(info)}</p>
   <h2>年齢ごとの空き人数</h2>
   <div class="vac"><table>
     <thead><tr>{''.join(f'<th>{a}歳</th>' for a in AGES)}</tr></thead>
